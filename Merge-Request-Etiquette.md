@@ -10,7 +10,7 @@ The primary reason we use MRs is to ensure quality in the commits that are made 
 
 # Preparing an MR (reviewee)
 
-![ezgif.com-gif-maker](uploads/c967bb884aa0e436e3947abefa1e644c/ezgif.com-gif-maker.gif)
+![](https://i.imgur.com/22DVyxN.gif)
 
 We want to make our merge requests easier for reviewers so that code can ship quickly and empty the review column. This starts even before coding, [Planning of tasks](https://gitlab.com/kahuna-workforce-solutions/kahuna-ui-2.0/-/wikis/Guidelines/Breaking-Down-Stories)
 
@@ -40,7 +40,7 @@ A good quality MR will have the following characteristics:
 
 
 # The Reviewer
-![giphy__1_](uploads/0cef56de6220ed058033798578e62c41/giphy__1_.gif)
+![](https://i.imgur.com/XtTg5Xd.gif)
 
 - Read the pull request title and body to see that you get the need and value of the pull quickly.
 - Check the ticket(ANG-123) hopefully linked 
@@ -57,5 +57,4 @@ State what is the blocker explicitly.
 
 Once all is approved for merging it is usually the **reviewees** responsibility to do all checks and make sure the merge order is maintained. One way to ensure this is using gitlab's 'Merge request dependencies'. If everything looks good merge away
 
-![giphy-tumblr](uploads/4fa7e78a4fe41332c0ee2ec5ce25371e/giphy-tumblr.gif)
-
+![](https://i.imgur.com/1RxwdQD.gif)
